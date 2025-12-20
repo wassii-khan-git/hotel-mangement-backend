@@ -26,7 +26,7 @@ app.use(
   cors({
     origin: [
       "http://localhost:5173",
-      "https://hotel-mangement-backend.vercel.app/v1/api",
+      "https://hotel-mangement-backend.vercel.app",
     ],
     credentials: true,
   })

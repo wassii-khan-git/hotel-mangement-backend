@@ -50,9 +50,6 @@ importers:
       sequelize-cli:
         specifier: ^6.6.3
         version: 6.6.3
-      start:
-        specifier: ^5.1.0
-        version: 5.1.0
 
 packages:
 
@@ -842,11 +839,6 @@ packages:
   split2@4.2.0:
     resolution: {integrity: sha512-UcjcJOWknrNkF6PLX83qcHM6KHgVKNkV62Y8a5uYDVv9ydGQVwAHMKqHdJje1VTWpljG0WYpCDhrCdAOYH4TWg==}
     engines: {node: '>= 10.x'}
-
-  start@5.1.0:
-    resolution: {integrity: sha512-lirwWQmvBC65bnxU3HzKx5m7vfZJZTx/FrKyPWbtobcvujGbinQQRrNodtcgkp4mTZ00umzDeg7lraN351l0aA==}
-    engines: {node: '>=4'}
-    deprecated: Deprecated in favor of https://github.com/deepsweet/start
 
   statuses@2.0.2:
     resolution: {integrity: sha512-DvEy55V3DB7uknRo+4iOGT5fP1slR8wQohVdknigZPMpMstaKJQWhwiYBACJE3Ul2pTnATihhBYnRhZQHGBiRw==}
@@ -1786,8 +1778,6 @@ snapshots:
       semver: 7.7.3
 
   split2@4.2.0: {}
-
-  start@5.1.0: {}
 
   statuses@2.0.2: {}
 

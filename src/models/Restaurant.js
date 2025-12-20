@@ -1,6 +1,9 @@
 // models/Restaurant.js
 import bcrypt from "bcryptjs";
 import jwt from "jsonwebtoken";
+import dotenv from "dotenv";
+
+dotenv.config();
 
 export default (sequelize, DataTypes) => {
   const Restaurant = sequelize.define(

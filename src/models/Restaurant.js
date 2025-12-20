@@ -1,5 +1,5 @@
 // models/Restaurant.js
-import bcrypt from "bcrypt";
+import bcrypt from "bcryptjs";
 import jwt from "jsonwebtoken";
 
 export default (sequelize, DataTypes) => {

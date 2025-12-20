@@ -24,7 +24,10 @@ app.use(urlencoded({ limit: "50mb", extended: true }));
 // cors
 app.use(
   cors({
-    origin: ["http://localhost:5173"],
+    origin: [
+      "http://localhost:5173",
+      "https://hotel-mangement-backend.vercel.app/v1/api",
+    ],
     credentials: true,
   })
 );
